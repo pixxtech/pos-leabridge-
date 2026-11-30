@@ -1,1 +1,7 @@
- 
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Send Requests To Public Directory
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
