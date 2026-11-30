@@ -1,0 +1,1 @@
+$(function(){$("#basic-example").steps({headerTag:"h3",bodyTag:"section",transitionEffect:"slide",onFinished:function(event,currentIndex){$('.wizard-form').submit()},}),$("#vertical-example").steps({headerTag:"h3",bodyTag:"section",transitionEffect:"slide",stepsOrientation:"vertical",onFinished:function(event,currentIndex){$('.wizard-form').submit()},})})
